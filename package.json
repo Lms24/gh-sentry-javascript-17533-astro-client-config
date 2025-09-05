@@ -9,6 +9,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.13.5"
+    "@astrojs/node": "^9.4.3",
+    "@sentry/astro": "^10.10.0",
+    "astro": "5.13.5"
   }
 }

@@ -24,6 +24,7 @@ export default defineConfig({
       rollupOptions: {
         external: ["fsevents"], //  Added fsevents because an error occurred when build.
       },
+      sourcemap: true,
     },
   },
 });
